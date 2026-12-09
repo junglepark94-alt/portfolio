@@ -577,6 +577,14 @@ if (modal) {
       }
     });
   });
+
+  // ?project=<id>로 들어오면 그 프로젝트 상세를 바로 연다 (PDF 포트폴리오의 프로젝트별 링크용)
+  const deepLinkId = new URLSearchParams(location.search).get('project');
+  const deepLinkCard = deepLinkId && document.querySelector(`.project-card[data-pid="${CSS.escape(deepLinkId)}"]`);
+  if (deepLinkCard) {
+    deepLinkCard.scrollIntoView({ block: 'center' });
+    openModal(deepLinkCard);
+  }
 }
 
 // ── Cover Flow ────────────────────────────────
