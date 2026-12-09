@@ -1310,7 +1310,7 @@ form[data-lang="en"] .lang-ko { display: none !important; }
   .hero-inner { padding: 5.5rem 1.25rem 2.5rem; }
   .hero-main { flex-direction: column; align-items: flex-start; gap: 2rem; padding: 2.5rem 0; }
   .hero-photo { order: -1; }
-  .hero-photo-frame { width: min(62%, 220px); }
+  .hero-photo-frame { width: min(62vw, 220px); }
   .hero-photo-cap { text-align: left; }
   .hn-name { font-size: 2.6rem; }
   .hn-suffix { font-size: 1.7rem; }
